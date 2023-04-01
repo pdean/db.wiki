@@ -1,3 +1,3 @@
 Welcome to the db wiki!
 
-[[windows|windows stuff]]
+[[windows1|windows2]]
