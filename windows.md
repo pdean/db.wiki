@@ -1,1 +1,1 @@
-[[installs|installs]]
+[[installs|windows/installs]]
